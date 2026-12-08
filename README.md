@@ -1,8 +1,8 @@
 # AI video edit recipes
 
-20 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one says what it cost, what changed and what slipped.
+20 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one gives the clip and setting, what changed and what slipped.
 
-Every clip here is one we made ourselves with AI. Each recipe links to its full test, with the exact words we typed, a side-by-side video and the frame checks. To make the same change on a clip of your own, open the full test, take the words we typed, put in your own details and run it in Swap.
+Every clip here is one we made ourselves with AI. Each one links to its full test on riffkit.ai, with the settings, what we asked for and what we checked. To make the same change on a clip of your own, follow the steps in its full test.
 
 Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-08. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
 
@@ -37,7 +37,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** All three outfits changed as written; face, hair, shots and timing held
 - **What slipped:** She held the phone in her hand instead of tucking it on her shoulder; her shoes turned black
 
-[Full test: Change an outfit](https://riffkit.ai/blog/change-outfit-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=outfit) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=outfit)
+[Full test: Change an outfit](https://riffkit.ai/blog/change-outfit-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=outfit) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=outfit)
 
 ## Outfit and place
 
@@ -47,7 +47,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A gingham sundress and a farmers' market lemonade stand in every frame; face, gestures, caption and sound held
 - **What slipped:** A chalkboard sign with a misspelled word and blurred people far back, though we asked for neither; the cutting board merged into the counter
 
-[Full test: Change an outfit](https://riffkit.ai/blog/change-outfit-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=outfit_and_place) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=outfit_and_place)
+[Full test: Change an outfit](https://riffkit.ai/blog/change-outfit-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=outfit_and_place) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=outfit_and_place)
 
 ## Costume
 
@@ -57,7 +57,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A full Santa costume (velvet jacket, belt with a gold buckle, red trousers, knee-high boots, hat) at every quarter-second check; face, moves, caption and sound held
 - **What slipped:** The hat sat under her bun, so the bun shows on top; the long sleeves covered the hair tie on her wrist
 
-[Full test: Put on a costume](https://riffkit.ai/blog/put-costume-on-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=costume) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=costume)
+[Full test: Put on a costume](https://riffkit.ai/blog/put-costume-on-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=costume) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=costume)
 
 ## Clothes color
 
@@ -65,7 +65,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A gray tank became a blue crew-neck tee in all five shots
 - **What slipped:** The blue came out turquoise, brighter than the cobalt we asked for
 
-[Full test: Change clothes color](https://riffkit.ai/blog/change-clothes-color-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=clothes_color) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=clothes_color)
+[Full test: Change clothes color](https://riffkit.ai/blog/change-clothes-color-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=clothes_color) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=clothes_color)
 
 ## Hair color
 
@@ -75,7 +75,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** Copper red in all four shots
 - **What slipped:** An earlier run asking for a bob with a fringe changed three of four shots
 
-[Full test: Change hair color](https://riffkit.ai/blog/change-hair-color-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=hair_color) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=hair_color)
+[Full test: Change hair color](https://riffkit.ai/blog/change-hair-color-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=hair_color) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=hair_color)
 
 ## Beard
 
@@ -85,7 +85,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A chest-length beard gone in all 193 frames, through a head turn and a hand over the chin; face, room and voice held. Put back on: a full beard in all 193 frames, with his lips still moving with the line
 - **What slipped:** A short stubble stayed, although we asked for none; his hand still strokes down to where the beard ended. Put back on, the beard stopped at his T-shirt's neckline instead of mid-chest
 
-[Full test: Remove a beard](https://riffkit.ai/blog/remove-beard-from-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=beard) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=beard)
+[Full test: Remove a beard](https://riffkit.ai/blog/remove-beard-from-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=beard) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=beard)
 
 ## Tattoo
 
@@ -95,7 +95,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A black peony tattoo gone from her forearm in all 137 frames where it shows, through a pen throw, with no outline or smudge; face, room and sound held
 - **What slipped:** The whole frame came back about 4% darker. The tattoo was one we had added with Swap the day before
 
-[Full test: Remove a tattoo](https://riffkit.ai/blog/remove-tattoo-from-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=tattoo) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=tattoo)
+[Full test: Remove a tattoo](https://riffkit.ai/blog/remove-tattoo-from-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=tattoo) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=tattoo)
 
 ## Spoken line
 
@@ -105,7 +105,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** The new line word for word in the transcript, the mouth opening and closing with it, and the same face, from a character made from one frame
 - **What slipped:** A new take of the scene: the camera sits a little closer and the bathroom fittings differ; his lips stay slightly parted in the pause between sentences
 
-[Full test: Change a spoken line](https://riffkit.ai/blog/change-words-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=spoken_line) · [Try it in Riffkit](https://riffkit.ai/app/?utm_source=edit_recipes&utm_medium=github&utm_content=spoken_line)
+[Full test: Change a spoken line](https://riffkit.ai/blog/change-words-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=spoken_line) · [Open Adapt in Riffkit](https://riffkit.ai/app/?mode=adapt&utm_source=edit_recipes&utm_medium=github&utm_content=spoken_line)
 
 ## Add an object
 
@@ -115,7 +115,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** Sunglasses on her face and a plant on the desk at every half-second check
 - **What slipped:** The frame came out thin metal, not black. Clear glasses on a four-shot clip stayed on in only the first and last shots
 
-[Full test: Add an object](https://riffkit.ai/blog/add-object-to-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object)
+[Full test: Add an object](https://riffkit.ai/blog/add-object-to-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object)
 
 ## Replace an object
 
@@ -125,7 +125,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A new keyboard at every check; face, room, caption and sound held
 - **What slipped:** Mostly white keycaps with a block of pink, not the pastel pink keycaps we asked for
 
-[Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=replace_an_object) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=replace_an_object)
+[Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=replace_an_object) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=replace_an_object)
 
 ## Object color
 
@@ -135,7 +135,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A white mailer bag came back hot pink in every frame
 - **What slipped:** The bag was drawn on the desk 2.6 seconds before it appears in the original
 
-[Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=object_color) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=object_color)
+[Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=object_color) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=object_color)
 
 ## Product
 
@@ -145,7 +145,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A new lipstick, from two photos, in every beat; the spoken lines unchanged
 - **What slipped:** The shade slipped toward the old one near 9 seconds; a smile became a swatch on her hand
 
-[Full test: Replace a product](https://riffkit.ai/blog/replace-product-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=product) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=product)
+[Full test: Replace a product](https://riffkit.ai/blog/replace-product-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=product) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=product)
 
 ## Person
 
@@ -155,7 +155,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** With a saved character photo, the new face in every shot
 - **What slipped:** Described in words only, the hair changed and the face stayed (11 s, Seedance 2.0, 480p, 720 credits)
 
-[Full test: Change the person](https://riffkit.ai/blog/change-person-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=person) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=person)
+[Full test: Change the person](https://riffkit.ai/blog/change-person-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=person) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=person)
 
 ## Pet
 
@@ -165,7 +165,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** An orange tabby became a gray British Shorthair from one photo in every shot, with the original sound
 - **What slipped:** Darker eyes in a backlit close-up, and a bulkier cat
 
-[Full test: Replace a pet](https://riffkit.ai/blog/replace-pet-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=pet) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=pet)
+[Full test: Replace a pet](https://riffkit.ai/blog/replace-pet-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=pet) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=pet)
 
 ## Car
 
@@ -175,7 +175,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A red coupe became a green SUV from one front photo; cuts, camera moves and music held
 - **What slipped:** A wheel close-up kept the coupe's wheel; the rear was invented
 
-[Full test: Replace a car](https://riffkit.ai/blog/replace-car-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=car) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=car)
+[Full test: Replace a car](https://riffkit.ai/blog/replace-car-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=car) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=car)
 
 ## Car paint
 
@@ -183,7 +183,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** Blue in all four shots, from a written request
 - **What slipped:** A small patch on the right rear corner stayed red in the last second and a half
 
-[Full test: Replace a car](https://riffkit.ai/blog/replace-car-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=car_paint) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=car_paint)
+[Full test: Replace a car](https://riffkit.ai/blog/replace-car-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=car_paint) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=car_paint)
 
 ## Background
 
@@ -193,7 +193,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A living room became the same beach boardwalk in all four shots
 - **What slipped:** Five small differences, including a missing necklace and a sticker that wasn't there
 
-[Full test: Change a background](https://riffkit.ai/blog/change-video-background-ai?utm_source=edit_recipes&utm_medium=github&utm_content=background) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=background)
+[Full test: Change a background](https://riffkit.ai/blog/change-video-background-ai?utm_source=edit_recipes&utm_medium=github&utm_content=background) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=background)
 
 ## Weather
 
@@ -203,7 +203,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** Snow on the ground held to the last frame
 - **What slipped:** Falling snow barely showed. Rain gave wet paving for about 2 seconds, then dry again
 
-[Full test: Change the weather](https://riffkit.ai/blog/change-weather-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=weather) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=weather)
+[Full test: Change the weather](https://riffkit.ai/blog/change-weather-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=weather) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=weather)
 
 ## Day to night
 
@@ -211,7 +211,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** A night sky, lit windows and canopy lights
 - **What slipped:** The light on her face stayed close to daytime. On a 12-shot clip, Seedance 2.0 turned 1 shot and Seedance 2.5 turned 6
 
-[Full test: Day to night](https://riffkit.ai/blog/day-to-night-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=day_to_night) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=day_to_night)
+[Full test: Day to night](https://riffkit.ai/blog/day-to-night-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=day_to_night) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=day_to_night)
 
 ## Anime look
 
@@ -221,10 +221,10 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What changed:** Two of three scenes came out fully anime
 - **What slipped:** On the red carpet, the chandeliers and gold columns stayed semi-realistic
 
-[Full test: Video to anime](https://riffkit.ai/blog/video-to-anime-converter?utm_source=edit_recipes&utm_medium=github&utm_content=anime_look) · [Try it in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=anime_look)
+[Full test: Video to anime](https://riffkit.ai/blog/video-to-anime-converter?utm_source=edit_recipes&utm_medium=github&utm_content=anime_look) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=anime_look)
 
 ## How this list is made
 
-A GitHub Action reads the table on [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) every week and rebuilds this README with `scripts/build_readme.py`. The images are the comparison images from each full test. When a new test is added to that page, it shows up here.
+A GitHub Action reads the table on [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) every Monday and rebuilds this README with `scripts/build_readme.py`. Each image is the comparison image on that row's full test. When a new test is added to that page, it shows up here.
 
 Text and images © Riffkit.
