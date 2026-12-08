@@ -15,7 +15,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 | [Hair color](#hair-color) | 8 s, four shots; Seedance 2.0, 720p, 1,080 credits |
 | [Beard](#beard) | 8 s, one shot; Seedance 2.0, 480p, 540 credits a run |
 | [Tattoo](#tattoo) | 7 s, one shot; Seedance 2.0, 480p, 480 credits |
-| [Spoken line](#spoken-line) | The same 8 s clip, made again with Adapt; Seedance 2.0, 480p, 400 credits |
+| [Spoken line](#spoken-line) | The 8 s beard clip, made again with Adapt; Seedance 2.0, 480p, 400 credits |
 | [Add an object](#add-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
 | [Replace an object](#replace-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
 | [Object color](#object-color) | 7.5 s; Seedance 2.0, 720p, 960 credits |
@@ -23,10 +23,10 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 | [Person](#person) | 12 s, three scenes; Seedance 2.5, 720p |
 | [Pet](#pet) | 10 s, three shots; Seedance 2.5, 720p, 1,980 credits |
 | [Car](#car) | 10 s, four shots; Seedance 2.5, 720p, 1,980 credits |
-| [Car paint](#car-paint) | Same clip; Seedance 2.0, 720p, 1,320 credits |
+| [Car paint](#car-paint) | The same 10 s car clip; Seedance 2.0, 720p, 1,320 credits |
 | [Background](#background) | 8 s, four shots; Seedance 2.5, 720p, 1,620 credits |
 | [Weather](#weather) | 5 s; Seedance 2.0, 720p, 600 credits a run |
-| [Day to night](#day-to-night) | 5 s, one shot; Seedance 2.0, 720p, 720 credits |
+| [Day to night](#day-to-night) | 5 s, one camera position; Seedance 2.0, 720p, 720 credits |
 | [Anime look](#anime-look) | 12 s, three scenes; Seedance 2.5, 720p, 2,160 credits |
 
 ## Outfit
@@ -101,7 +101,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 
 [![Spoken line: the original on the left, the Adapt result on the right](https://riffkit.ai/showcase/adapt-new-line-compare.webp)](https://riffkit.ai/blog/change-words-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=spoken_line)
 
-- **Clip and setting:** The same 8 s clip, made again with Adapt; Seedance 2.0, 480p, 400 credits
+- **Clip and setting:** The 8 s beard clip, made again with Adapt; Seedance 2.0, 480p, 400 credits
 - **What changed:** The new line word for word in the transcript, the mouth opening and closing with it, and the same face, from a character made from one frame
 - **What slipped:** A new take of the scene: the camera sits a little closer and the bathroom fittings differ; his lips stay slightly parted in the pause between sentences
 
@@ -179,7 +179,9 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 
 ## Car paint
 
-- **Clip and setting:** Same clip; Seedance 2.0, 720p, 1,320 credits
+[![Car paint: the original on the left, the Swap result on the right](https://riffkit.ai/showcase/car-color-compare.webp)](https://riffkit.ai/blog/replace-car-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=car_paint)
+
+- **Clip and setting:** The same 10 s car clip; Seedance 2.0, 720p, 1,320 credits
 - **What changed:** Blue in all four shots, from a written request
 - **What slipped:** A small patch on the right rear corner stayed red in the last second and a half
 
@@ -207,7 +209,9 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 
 ## Day to night
 
-- **Clip and setting:** 5 s, one shot; Seedance 2.0, 720p, 720 credits
+[![Day to night: the original on the left, the Swap result on the right](https://riffkit.ai/showcase/day-night-compare.webp)](https://riffkit.ai/blog/day-to-night-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=day_to_night)
+
+- **Clip and setting:** 5 s, one camera position; Seedance 2.0, 720p, 720 credits
 - **What changed:** A night sky, lit windows and canopy lights
 - **What slipped:** The light on her face stayed close to daytime. On a 12-shot clip, Seedance 2.0 turned 1 shot and Seedance 2.5 turned 6
 
