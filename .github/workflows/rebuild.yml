@@ -1,0 +1,26 @@
+name: Rebuild README
+
+on:
+  schedule:
+    - cron: "23 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the test table from riffkit.ai
+        run: curl -fsSL --retry 3 -A "ai-video-edit-recipes (+https://github.com/riffkit/ai-video-edit-recipes)" https://riffkit.ai/blog/edit-existing-video-with-ai -o "$RUNNER_TEMP/page.html"
+      - name: Rebuild README.md
+        run: python3 scripts/build_readme.py "$RUNNER_TEMP/page.html" --check-images
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "README unchanged"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Rebuild README from riffkit.ai"
+          git push

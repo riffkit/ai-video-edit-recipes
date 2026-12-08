@@ -1,0 +1,20 @@
+{
+  "_comment": "Comparison image for each row of the table, by the row's Change name, from riffkit.ai/showcase/. A row with no entry here is shown without an image.",
+  "Outfit": "swap-outfit-compare.webp",
+  "Outfit and place": "outfit-place-swap-compare.webp",
+  "Costume": "santa-costume-compare.webp",
+  "Hair color": "es-pelo-cobrizo-compare.webp",
+  "Beard": "beard-removal-compare.webp",
+  "Tattoo": "tattoo-removal-compare.webp",
+  "Spoken line": "adapt-new-line-compare.webp",
+  "Add an object": "add-object-compare.webp",
+  "Replace an object": "object-swap-compare.webp",
+  "Object color": "mailer-color-swap-compare.webp",
+  "Product": "swap-product-compare.webp",
+  "Person": "swap-character-compare.webp",
+  "Pet": "pet-swap-compare.webp",
+  "Car": "car-swap-compare.webp",
+  "Background": "swap-background-compare.webp",
+  "Weather": "christmas-snow-compare.webp",
+  "Anime look": "swap-anime-compare.webp"
+}
