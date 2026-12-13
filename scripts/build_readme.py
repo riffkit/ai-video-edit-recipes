@@ -21,6 +21,7 @@ from html.parser import HTMLParser
 
 SITE = "https://riffkit.ai"
 SOURCE_PATH = "/blog/edit-existing-video-with-ai"
+PROMPTS_PATH = "/blog/ai-video-editing-prompts"
 UTM = "utm_source=edit_recipes&utm_medium=github"
 HEADER = ["Change", "Clip and setting", "What changed", "What slipped", "Full test"]
 HEADING_RE = re.compile(r"^(\d+) changes we tested\b", re.I)
@@ -194,6 +195,9 @@ def build(page_html, date, images, check_links):
                             test_title=test_title, test_url=test_url, app_url=app_url, image_url=image_url,
                             tool=tool))
 
+    if check_links and fetch(SITE + PROMPTS_PATH) is None:
+        fail("the prompts page did not answer 200: %s%s" % (SITE, PROMPTS_PATH))
+
     n = len(entries)
     src = "%s%s?%s&utm_content=source" % (SITE, SOURCE_PATH, UTM)
     out = []
@@ -204,6 +208,8 @@ def build(page_html, date, images, check_links):
     out.append("Every clip here is one we made ourselves with AI. Each one links to its full test on riffkit.ai, "
                "with the settings, what we asked for and what we checked. To make the same change on a clip of "
                "your own, follow the steps in its full test.\n")
+    out.append("For the wording, see [AI video editing prompts](%s%s?%s&utm_content=prompts): requests we ran, word for "
+               "word, with what came back.\n" % (SITE, PROMPTS_PATH, UTM))
     out.append("Read from [riffkit.ai](%s) on %s. Credits are what each run cost when we tested it. Swap bills "
                "per second of finished video, so a shorter clip or a 480p draft costs less.\n" % (src, date))
     out.append("| Change | Clip and setting |\n|---|---|")

@@ -1,10 +1,12 @@
 # AI video edit recipes
 
-20 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one gives the clip and setting, what changed and what slipped.
+21 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one gives the clip and setting, what changed and what slipped.
 
 Every clip here is one we made ourselves with AI. Each one links to its full test on riffkit.ai, with the settings, what we asked for and what we checked. To make the same change on a clip of your own, follow the steps in its full test.
 
-Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-08. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
+For the wording, see [AI video editing prompts](https://riffkit.ai/blog/ai-video-editing-prompts?utm_source=edit_recipes&utm_medium=github&utm_content=prompts): requests we ran, word for word, with what came back.
+
+Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-13. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
 
 | Change | Clip and setting |
 |---|---|
@@ -19,6 +21,7 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 | [Add an object](#add-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
 | [Replace an object](#replace-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
 | [Object color](#object-color) | 7.5 s; Seedance 2.0, 720p, 960 credits |
+| [A new movement](#a-new-movement) | 5 s, one shot; Seedance 2.0 Fast, 480p, 300 credits; two more toys at 720p, 500 credits each |
 | [Product](#product) | 15 s, spoken Spanish; Seedance 2.5, 720p, 2,880 credits |
 | [Person](#person) | 12 s, three scenes; Seedance 2.5, 720p |
 | [Pet](#pet) | 10 s, three shots; Seedance 2.5, 720p, 1,980 credits |
@@ -136,6 +139,16 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What slipped:** The bag was drawn on the desk 2.6 seconds before it appears in the original
 
 [Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=object_color) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=object_color)
+
+## A new movement
+
+[![A new movement: the original on the left, the Swap result on the right](https://riffkit.ai/showcase/bear-walk-compare.webp)](https://riffkit.ai/blog/make-something-in-video-move-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=a_new_movement)
+
+- **Clip and setting:** 5 s, one shot; Seedance 2.0 Fast, 480p, 300 credits; two more toys at 720p, 500 credits each
+- **What changed:** A teddy bear that sat still in the source stood up, took five short steps and stopped; a bear under a Christmas tree and a plush rabbit on a shop counter also stood up, walked and stopped, in one run each; the rooms and the locked cameras lined up with the sources
+- **What slipped:** Their legs came out longer than they looked while they sat, the pictures came back a little darker, and the rabbit took four steps where we asked for two
+
+[Full test: Make something move](https://riffkit.ai/blog/make-something-in-video-move-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=a_new_movement) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=a_new_movement)
 
 ## Product
 
