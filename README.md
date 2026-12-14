@@ -6,7 +6,7 @@ Every clip here is one we made ourselves with AI. Each one links to its full tes
 
 For the wording, see [AI video editing prompts](https://riffkit.ai/blog/ai-video-editing-prompts?utm_source=edit_recipes&utm_medium=github&utm_content=prompts): requests we ran, word for word, with what came back.
 
-Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-13. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
+Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-14. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
 
 | Change | Clip and setting |
 |---|---|
