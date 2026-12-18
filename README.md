@@ -1,12 +1,12 @@
 # AI video edit recipes
 
-21 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one gives the clip and setting, what changed and what slipped.
+23 changes we made to existing AI video clips with [Riffkit](https://riffkit.ai/?utm_source=edit_recipes&utm_medium=github&utm_content=intro): outfits, hair, objects, products, people, pets, cars, backgrounds and weather. Each one gives the clip and setting, what changed and what slipped.
 
 Every clip here is one we made ourselves with AI. Each one links to its full test on riffkit.ai, with the settings, what we asked for and what we checked. To make the same change on a clip of your own, follow the steps in its full test.
 
 For the wording, see [AI video editing prompts](https://riffkit.ai/blog/ai-video-editing-prompts?utm_source=edit_recipes&utm_medium=github&utm_content=prompts): requests we ran, word for word, with what came back.
 
-Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-14. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
+Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_source=edit_recipes&utm_medium=github&utm_content=source) on 2026-12-18. Credits are what each run cost when we tested it. Swap bills per second of finished video, so a shorter clip or a 480p draft costs less.
 
 | Change | Clip and setting |
 |---|---|
@@ -19,8 +19,10 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 | [Tattoo](#tattoo) | 7 s, one shot; Seedance 2.0, 480p, 480 credits |
 | [Spoken line](#spoken-line) | The 8 s beard clip, made again with Adapt; Seedance 2.0, 480p, 400 credits |
 | [Add an object](#add-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
+| [Remove an object](#remove-an-object) | The same 11 s clip; Seedance 2.0, 480p, 720 credits |
 | [Replace an object](#replace-an-object) | 11 s, one shot; Seedance 2.0, 720p, 1,440 credits |
 | [Object color](#object-color) | 7.5 s; Seedance 2.0, 720p, 960 credits |
+| [Two object colors at once](#two-object-colors-at-once) | The same 11 s clip as the plant removal; Seedance 2.0, 480p, 720 credits |
 | [A new movement](#a-new-movement) | 5 s, one shot; Seedance 2.0 Fast, 480p, 300 credits; two more toys at 720p, 500 credits each |
 | [Product](#product) | 15 s, spoken Spanish; Seedance 2.5, 720p, 2,880 credits |
 | [Person](#person) | 12 s, three scenes; Seedance 2.5, 720p |
@@ -120,6 +122,14 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 
 [Full test: Add an object](https://riffkit.ai/blog/add-object-to-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=add_an_object)
 
+## Remove an object
+
+- **Clip and setting:** The same 11 s clip; Seedance 2.0, 480p, 720 credits
+- **What changed:** The plant and its pot gone in all 265 frames; her hand, the laundry basket and her jeans came back where the pot had stood, and the sunglasses stayed
+- **What slipped:** A thin headset cable the pot had hidden didn't come back for the last 2.7 seconds
+
+[Full test: Remove an object](https://riffkit.ai/blog/remove-object-from-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=remove_an_object) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=remove_an_object)
+
 ## Replace an object
 
 [![Replace an object: the original on the left, the Swap result on the right](https://riffkit.ai/showcase/object-swap-compare.webp)](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=replace_an_object)
@@ -139,6 +149,14 @@ Read from [riffkit.ai](https://riffkit.ai/blog/edit-existing-video-with-ai?utm_s
 - **What slipped:** The bag was drawn on the desk 2.6 seconds before it appears in the original
 
 [Full test: Replace an object](https://riffkit.ai/blog/replace-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=object_color) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=object_color)
+
+## Two object colors at once
+
+- **Clip and setting:** The same 11 s clip as the plant removal; Seedance 2.0, 480p, 720 credits
+- **What changed:** A black keyboard came back white and a white laundry basket bright red in every frame checked, while the white pot, shutters and a towel in the basket stayed white
+- **What slipped:** The keyboard's orange backlight, which we asked to keep, was gone
+
+[Full test: Change an object's color](https://riffkit.ai/blog/change-color-of-object-in-video-ai?utm_source=edit_recipes&utm_medium=github&utm_content=two_object_colors_at_once) · [Open Swap in Riffkit](https://riffkit.ai/app/?mode=swap&utm_source=edit_recipes&utm_medium=github&utm_content=two_object_colors_at_once)
 
 ## A new movement
 
